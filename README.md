@@ -1,6 +1,6 @@
 # Home Assistant 企微通集成 v2.0.0（fork 版：新增语音接收）
 
-https://img.shields.io/github/v/release/yzg790787394/workchat_integration](https://github.com/yzg790787394/workchat_integration/releases)
+https://img.shields.io/github/v/release/lxg20082008/workchat_integration](https://github.com/lxg20082008/workchat_integration/releases)
 https://img.shields.io/badge/License-MIT-yellow.svg](https://github.com/yzg790787394/workchat_integration/blob/main/LICENSE)
 https://img.shields.io/badge/HACS-Custom-orange.svg](https://github.com/hacs/integration)
 
@@ -30,7 +30,7 @@ https://img.shields.io/badge/HACS-Custom-orange.svg](https://github.com/hacs/int
 
 1. 在HACS的"集成"部分，点击右上角的三点菜单
 2. 选择"自定义存储库"
-3. 在存储库字段输入：`https://github.com/yzg790787394/workchat_integration/custom_components/workchat_integration`
+3. 在存储库字段输入：`https://github.com/lxg20082008/workchat_integration/custom_components/workchat_integration`
 4. 类别选择"集成"
 5. 点击"添加"保存
 6. 在HACS中找到"企微通"集成并点击安装
@@ -38,7 +38,7 @@ https://img.shields.io/badge/HACS-Custom-orange.svg](https://github.com/hacs/int
 
 ### 手动安装
 
-1. 下载最新的https://github.com/yzg790787394/workchat_integration/releases
+1. 下载最新的https://github.com/lxg20082008/workchat_integration/releases
 2. 解压并将`workchat_integration`文件夹放入Home Assistant的`custom_components`目录
 3. 重启Home Assistant
 
